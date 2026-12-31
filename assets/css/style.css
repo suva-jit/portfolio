@@ -1623,7 +1623,7 @@ body{
         width: 160px;
         padding-top: 18px;
         text-align: center;
-        background:linear-gradient(140deg,var(--nav-bg-color),var(--nav-bg-color),#031629);
+        background:linear-gradient(140deg,var(--nav-bg-color),var(--nav-bg-color),#044483ea);
         /* box-shadow: rgba(255, 255, 255, 0.432) 3px 3px 6px 0px inset, rgba(255, 255, 255, 0.432) -3px -3px 6px 1px inset;    */
     }
     .footer_content h5{
@@ -1670,7 +1670,6 @@ body{
     }
     .foot .pp{
         padding-left: 10px !important;
-        /* color: #6e6e6ed5; */
         color: #ffffffa8;
         /* font-family: var(--style-font); */
         letter-spacing: 1px;
