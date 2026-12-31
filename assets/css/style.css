@@ -1321,17 +1321,16 @@ body{
         transition: all ease-in-out .8s;
     }
 
-    .ser:hover::before{
+    /* .ser:hover::before{
         right: -100%;
     }
     .ser:hover::after{
         left: -100%;
     }
     .ser:hover{
-        /* box-shadow: 0px 0px 4px 1px var(--nav-hover); */
-       /* background:linear-gradient(140deg,var(--nav-bg-color),var(--nav-bg-color),#0070d8); */
-
-    }
+        box-shadow: 0px 0px 4px 1px var(--nav-hover);
+       background:linear-gradient(140deg,var(--nav-bg-color),var(--nav-bg-color),#0070d8);
+    } */
     .ser_box .ser .sr_icon{
         height: 80px;
         width: 80px;
