@@ -54,7 +54,7 @@ body{
 }
 .main #nav{
     width: 260px;
-    height: 763px;
+    height: 100%;
     padding:5px 0;
     /* position: sticky; */
     /* background:linear-gradient(115deg,#0053a3,var(--nav-bg-color),var(--nav-bg-color)); */
