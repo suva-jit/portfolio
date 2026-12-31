@@ -1267,13 +1267,13 @@ body{
     height: 14px;
     border: 0;
     border-radius: 20px;
-    background:linear-gradient(140deg,var(--nav-bg-color),#0070d8,#0070d8);
+    background:linear-gradient(140deg,var(--nav-bg-color),#0070d8b5,#0070d8);
     cursor: pointer;
     transition: width .3s, background .3s;
 }
 .dot.active{
      width: 34px;
-     background:linear-gradient(140deg,var(--nav-bg-color),#0070d8,#0070d8);
+     background:linear-gradient(140deg,var(--nav-bg-color),#0070d8b5,#0070d8);
     }
 
 
