@@ -1442,12 +1442,15 @@ body{
         font-family: var(--heading-font);
         color: var(--white);
       }
-      
+    /* .s_input-box input{
+
+    } */
       .s_input-box input{
         width: 100%;
         height: 24px;
         border: 1px solid #999;
         outline: none;
+        color: #fff;
         padding-left:20px;
         padding: 25px 10px !important;
         font-size: 13px;
