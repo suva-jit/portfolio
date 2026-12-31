@@ -1582,6 +1582,7 @@ body{
       .s_add p{
         color: #747474;
         font-size: 14px;
+        font-weight: 500;
         padding: 6px;
         line-height: 1.9;
       }
