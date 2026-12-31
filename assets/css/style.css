@@ -1295,7 +1295,7 @@ body{
         /* background-color: var(--nav-bg-color); */
         scroll-snap-align: start;
         scroll-snap-stop: always;
-        /* flex: 0 0 100%;  */
+        flex: 0 0 100%; 
     }
     .ser_box .ser::after{
         height: 100%;
