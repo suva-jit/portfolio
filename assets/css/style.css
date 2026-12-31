@@ -1249,8 +1249,15 @@ body{
         padding: 20px 0;
         width: 100%;
         display: flex;
-        justify-content: space-evenly;
-        flex-wrap: wrap;
+        gap: 16px;
+        /* width: min(340px, 92vw); */
+        /* padding: 16px; */
+        overflow-x: auto;               
+        scroll-snap-type: x mandatory; 
+        scroll-padding: 16px;
+        scroll-behavior: smooth;
+        background: #040B14;
+        border-radius: 20px;
     }
     .ser_box .ser{
         height: auto;
