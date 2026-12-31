@@ -55,6 +55,8 @@ links.forEach(e => {
     });
 
 
+
+    
 const slider = document.querySelector('.ser_box');
   const cards = slider.querySelectorAll('.ser');
   const dotsBox = document.querySelector('.dots');
