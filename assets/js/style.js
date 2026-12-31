@@ -67,7 +67,7 @@ const slider = document.querySelector('.ser_box');
   const dots = [...cards].map((card, i) => {
     const dot = document.createElement('button');
     dot.className = 'dot';
-    dot.setAttribute('aria-label', 'কার্ড ' + (i + 1));
+    dot.setAttribute('aria-label',  (i + 1));
     dot.onclick = () => { goTo(i); autoSlide(); };
     dotsBox.appendChild(dot);
     return dot;
