@@ -1273,10 +1273,10 @@ body{
 }
 .dot.active{
      width: 34px;
-     background: #14706a;
+     background:linear-gradient(140deg,var(--nav-bg-color),var(--nav-bg-color),#0070d8);
     }
 
-    
+
     .ser_box .ser{
         height: auto;
         width: 400px;
