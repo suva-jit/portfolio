@@ -55,5 +55,36 @@ links.forEach(e => {
     });
 
 
+const slider = document.querySelector('.ser_box');
+  const cards = slider.querySelectorAll('.ser');
+  const dotsBox = document.querySelector('.dots');
+  let timer;
+
+  const step = () => cards[0].offsetWidth + 16;
+  const current = () => Math.round(slider.scrollLeft / step());
+  const goTo = i => slider.scrollTo({ left: i * step(), behavior: 'smooth' });
+
+  const dots = [...cards].map((card, i) => {
+    const dot = document.createElement('button');
+    dot.className = 'dot';
+    dot.setAttribute('aria-label', 'কার্ড ' + (i + 1));
+    dot.onclick = () => { goTo(i); autoSlide(); };
+    dotsBox.appendChild(dot);
+    return dot;
+  });
+
+  function showActive() {
+    dots.forEach((dot, i) => dot.classList.toggle('active', i === current()));
+  }
+
+
+  function autoSlide() {
+    clearInterval(timer);
+    timer = setInterval(() => goTo((current() + 1) % cards.length), 2500);
+  }
+
+  slider.addEventListener('scroll', showActive);
+  showActive();
+  autoSlide();
 
     // ____________     https://demo.templatemonster.com/demo/253125.html
