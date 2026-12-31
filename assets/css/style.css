@@ -1292,7 +1292,7 @@ body{
         transition: all ease-in-out .5s;
         /* background:linear-gradient(140deg,var(--nav-bg-color),var(--nav-bg-color),#0070d8); */
         /* box-shadow: rgba(255, 255, 255, 0.212) 3px 3px 6px 0px inset, rgba(255, 255, 255, 0.212) -3px -3px 6px 1px inset; */
-        background-color: var(--nav-bg-color);
+        /* background-color: var(--nav-bg-color); */
         scroll-snap-align: start;
         scroll-snap-stop: always;
         flex: 0 0 100%; 
@@ -1374,7 +1374,7 @@ body{
         line-height: 1.3;
         color: var(--white);
         font-family: var(--heading-font);
-        width: 100%;
+        width: 90%;
         opacity: .7;
         text-align: center;
         margin-bottom: 19px;
