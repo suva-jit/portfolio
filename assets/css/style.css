@@ -1256,9 +1256,27 @@ body{
         scroll-snap-type: x mandatory; 
         scroll-padding: 16px;
         scroll-behavior: smooth;
-        background: #040B14;
         border-radius: 20px;
     }
+.ser_box { scrollbar-width: none; }
+.ser_box::-webkit-scrollbar { display: none; }
+
+.dots { display: flex; gap: 10px; }
+.dot {
+    width: 14px;
+    height: 14px;
+    border: 0;
+    border-radius: 20px;
+    background: #9dbab6;
+    cursor: pointer;
+    transition: width .3s, background .3s;
+}
+.dot.active{
+     width: 34px;
+     background: #14706a;
+    }
+
+    
     .ser_box .ser{
         height: auto;
         width: 400px;
@@ -1275,6 +1293,9 @@ body{
         /* background:linear-gradient(140deg,var(--nav-bg-color),var(--nav-bg-color),#0070d8); */
         /* box-shadow: rgba(255, 255, 255, 0.212) 3px 3px 6px 0px inset, rgba(255, 255, 255, 0.212) -3px -3px 6px 1px inset; */
         background-color: var(--nav-bg-color);
+        scroll-snap-align: start;
+        scroll-snap-stop: always;
+        flex: 0 0 100%; 
     }
     .ser_box .ser::after{
         height: 100%;
