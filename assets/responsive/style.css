@@ -166,6 +166,9 @@
     padding: 0;
     justify-content: center;
 }
+.ser_box{
+    width: 100%;
+}
 }
 @media (max-width:600px){
         
