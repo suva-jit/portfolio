@@ -113,7 +113,7 @@ body{
     border-radius: 50%;
     transition: all ease-out .5s;
     background: linear-gradient(150deg, var(--nav-bg-color), var(--nav-bg-color), #0053a3);
-    box-shadow: rgba(255, 255, 255, 0.589) 3px 3px 6px 0px inset, rgba(192, 192, 192, 0.651) -3px -3px 6px 1px inset;
+    box-shadow: rgba(255, 255, 255, 0.459) 3px 3px 6px 0px inset, rgba(192, 192, 192, 0.651) -3px -3px 6px 1px inset;
     cursor: pointer;
     /* transition: all ease .5s; */
 }
